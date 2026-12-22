@@ -62,3 +62,4 @@ Map your reflection groups to your actual speaker layout before anything else. T
 Cinematic Rooms Pro is a trademark of Liquid Sonics. Windows 10 and 11 are trademarks of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Liquid Sonics.
 
 <!-- m:056790bea2 -->
+
